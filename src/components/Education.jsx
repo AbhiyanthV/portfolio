@@ -23,7 +23,7 @@ export default function Education() {
             <div className="edu-meta">
               <span className="edu-meta-item">📅 2020 – 2024</span>
               <span className="edu-meta-item">📍 Bengaluru, Karnataka</span>
-              <span className="cgpa-badge">CGPA: 8.49 / 10</span>
+              <span className="cgpa-badge">CGPA: 8.47 / 10</span>
             </div>
           </div>
         </div>

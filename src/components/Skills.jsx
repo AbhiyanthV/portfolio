@@ -3,27 +3,35 @@ import useScrollReveal from '../hooks/useScrollReveal'
 const categories = [
   {
     label: 'Languages',
-    skills: ['Java', 'JavaScript', 'Python', 'SQL'],
+    skills: ['Java', 'Python', 'JavaScript', 'SQL'],
   },
   {
     label: 'Backend',
-    skills: ['Spring Boot', 'REST APIs', 'Hibernate', 'Spring Data JPA', 'Spring Security', 'Flask'],
+    skills: ['Spring Boot', 'Microservices', 'RESTful APIs', 'Hibernate', 'JPA', 'Spring MVC'],
   },
   {
     label: 'Frontend',
-    skills: ['React.js', 'HTML5', 'CSS3', 'Axios'],
+    skills: ['Angular', 'React.js', 'HTML5', 'CSS3'],
   },
   {
-    label: 'DevOps & Cloud',
-    skills: ['Docker', 'Kubernetes', 'AWS', 'GCP', 'Maven'],
+    label: 'DevOps / Cloud',
+    skills: ['Docker', 'Kubernetes', 'Jenkins', 'AWS'],
   },
   {
     label: 'Database',
-    skills: ['MySQL', 'MongoDB', 'PostgreSQL', 'H2'],
+    skills: ['MySQL', 'PostgreSQL', 'MongoDB'],
   },
   {
-    label: 'Tools & Concepts',
-    skills: ['Git', 'Postman', 'JWT', 'RBAC', 'OOP', 'System Design', 'Agile/Scrum'],
+    label: 'Security',
+    skills: ['JWT', 'RBAC', 'BCrypt'],
+  },
+  {
+    label: 'Tools',
+    skills: ['Git', 'Maven', 'Postman', 'Docker'],
+  },
+  {
+    label: 'CS Fundamentals',
+    skills: ['Data Structures & Algorithms', 'OOP', 'Operating Systems', 'System Design', 'Design Patterns', 'SOLID Principles'],
   },
 ]
 

@@ -4,23 +4,16 @@ const projects = [
   {
     icon: '🏠',
     name: 'Rental Management System',
-    desc: 'Full-stack platform for property listing and booking with JWT-based authentication, BCrypt encryption, and role-based access control for USER and ADMIN roles.',
+    desc: 'Full-stack platform with secure REST APIs built on Spring Boot and Spring Data JPA and an interactive React.js UI, following layered MVC architecture. Secured with JWT-based authentication, BCrypt password encryption, and Role-Based Access Control (RBAC), over optimized PostgreSQL schemas and queries.',
     award: null,
     tech: ['Spring Boot', 'Spring Security', 'JWT', 'React.js', 'Hibernate', 'Spring Data JPA', 'PostgreSQL'],
   },
   {
     icon: '🤖',
-    name: 'AI Chatbot for Placement Activity',
-    desc: 'NLP-powered chatbot handling placement queries and resume analysis with job role prediction and resume improvement suggestions at 80–90% accuracy. Deployed for internal college use.',
-    award: '🏆 Best Project — College Exhibition',
-    tech: ['Python', 'Flask', 'Gemini Pro', 'PyPDF2', 'NLP'],
-  },
-  {
-    icon: '💪',
-    name: 'Fitness Club Management System',
-    desc: 'Interactive web application with scalable REST APIs, responsive UI, and MongoDB-backed data management with optimized schemas for efficient retrieval.',
+    name: 'Agentic AI Placement Assistant using LangGraph',
+    desc: 'Agentic AI assistant built with Python, LangGraph, and Gemini Pro, implementing intelligent tool routing, prompt engineering, and LLM orchestration across SQL retrieval, resume analysis, and conversational workflows. A RAG pipeline answers natural language queries over a relational database, and a PyPDF2 + Gemini Pro module handles JD matching, AI-based ATS scoring, skill-gap analysis, and resume optimization.',
     award: null,
-    tech: ['Node.js', 'Express.js', 'MongoDB', 'HTML', 'CSS', 'JavaScript'],
+    tech: ['Python', 'Flask', 'LangGraph', 'Gemini Pro', 'RAG', 'NLP', 'PyPDF2'],
   },
 ]
 
@@ -34,7 +27,7 @@ export default function Projects() {
           <span className="eyebrow">// projects</span>
           <h2 className="section-title">What I've Built</h2>
           <p className="section-sub">
-            A selection of full-stack projects spanning enterprise Java, AI, and web development.
+            Full-stack projects spanning enterprise Java and applied AI.
           </p>
         </div>
 

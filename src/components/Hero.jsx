@@ -13,10 +13,10 @@ const floatingBadges = [
 const codeLines = [
   { indent: 0, text: 'const developer = {',      color: 'var(--text-2)' },
   { indent: 1, text: 'name:',   val: '"Abhiyanth V"',     color: 'var(--cyan)'   },
-  { indent: 1, text: 'role:',   val: '"Systems Engineer"', color: 'var(--indigo)' },
+  { indent: 1, text: 'role:',   val: '"Software Engineer"', color: 'var(--indigo)' },
   { indent: 1, text: 'company:', val: '"TCS"',             color: 'var(--violet)' },
   { indent: 1, text: 'domain:', val: '"BFSI"',             color: 'var(--cyan)'   },
-  { indent: 1, text: 'exp:',    val: '"1.4+ years"',        color: 'var(--emerald)'   },
+  { indent: 1, text: 'exp:',    val: '"1.5+ years"',        color: 'var(--emerald)'   },
   { indent: 1, text: 'stack:',  val: '["Java", "Spring", "React"]', color: 'var(--amber)' },
   { indent: 0, text: '}',                                  color: 'var(--text-2)' },
 ]
@@ -45,20 +45,20 @@ export default function Hero() {
 
           {/* ── Left: text ── */}
           <div className="hero-content">
-            <div className="hero-label">Java Developer &amp; Backend Engineer</div>
+            <div className="hero-label">Java Full Stack Developer</div>
 
             <h1 className="hero-name">Abhiyanth V</h1>
 
             <div className="hero-role">
-              Systems Engineer
+              Software Engineer
               <span className="at"> @ </span>
               <span className="co">Tata Consultancy Services</span>
             </div>
 
             <p className="hero-desc">
-              Building <strong style={{ color: 'var(--text-1)' }}>scalable enterprise applications</strong> and
-              high-performance REST APIs in the BFSI sector — delivering solutions
-              that serve millions of customers.
+              Designing <strong style={{ color: 'var(--text-1)' }}>secure, scalable backend services</strong> and
+              RESTful APIs with Java and Spring Boot in a distributed systems
+              environment — delivering solutions for 6M+ banking customers.
             </p>
 
             <div className="hero-actions">

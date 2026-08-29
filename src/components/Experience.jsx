@@ -23,28 +23,43 @@ export default function Experience() {
                 <div className="exp-company">Tata Consultancy Services</div>
                 <div className="exp-badge">Dec 2024 — Present</div>
               </div>
-              <div className="exp-role">Java Developer</div>
-              <div className="exp-loc">📍 Bengaluru, India · BFSI Domain</div>
+              <div className="exp-role">Software Engineer</div>
+              <div className="exp-loc">📍 Bengaluru, India · Java, Spring Boot, MySQL</div>
 
               <ul className="exp-list">
                 <li>
-                  Designed and developed <strong>RESTful APIs</strong> and backend
-                  services for a UK-based banking client in a cross-functional Agile
-                  team, serving <strong>6M+ customers</strong>.
+                  Designed and developed <strong>secure, high-performance backend
+                  services</strong> and <strong>RESTful APIs</strong> for a UK-based
+                  banking client, delivering reliable solutions for{' '}
+                  <strong>6M+ customers</strong> in a distributed systems environment.
                 </li>
                 <li>
-                  Managed the complete <strong>SDLC</strong> — requirement analysis,
-                  development, testing, and deployment — in an Agile environment.
+                  Developed and integrated backend services for Java-based{' '}
+                  <strong>BFSI</strong> applications, enabling seamless communication
+                  between server-side components and frontend interfaces.
                 </li>
                 <li>
-                  Optimized database performance by eliminating redundant multi-table
-                  joins and applying query tuning techniques, reducing query latency
-                  by <strong>80% (15s → 3s)</strong> and significantly improving API
-                  response time.
+                  Implemented automated <strong>reconciliation</strong> solutions to
+                  process, match, and validate large-scale financial transactions
+                  across distributed systems, ensuring data integrity, consistency,
+                  and seamless financial operations.
                 </li>
                 <li>
-                  Collaborated with cross-functional teams and stakeholders to
-                  translate business requirements into efficient backend solutions.
+                  Developed and optimized complex <strong>SQL queries</strong> and
+                  database schemas, eliminating redundant multi-table joins and
+                  applying query tuning techniques, reducing query latency by{' '}
+                  <strong>80% (15s → 3s)</strong>.
+                </li>
+                <li>
+                  Designed scalable <strong>microservices</strong> following{' '}
+                  <strong>MVC architecture</strong> and standard design patterns,
+                  supporting modular, maintainable backend systems with seamless{' '}
+                  <strong>system integrations</strong>.
+                </li>
+                <li>
+                  Participated in <strong>design discussions</strong>,{' '}
+                  <strong>code reviews</strong>, and documentation, contributing to
+                  team-wide engineering standards and best practices.
                 </li>
               </ul>
             </div>
