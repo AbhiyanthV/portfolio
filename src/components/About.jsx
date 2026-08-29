@@ -21,8 +21,8 @@ export default function About() {
             </div>
 
             <p className="about-bio reveal d1">
-              I'm a <strong>Java developer with nearly 2 years of experience</strong> designing
-              and developing secure, scalable backend services and RESTful APIs using
+              I'm a <strong>Java developer with nearly 2 years of experience</strong> in
+              designing and developing secure, scalable backend services and RESTful APIs using
               Java and Spring Boot, with hands-on experience in frontend development
               using React.js and a strong foundation in SQL, distributed systems, and
               system integrations.
