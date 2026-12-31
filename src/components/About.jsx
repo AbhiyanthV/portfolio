@@ -3,7 +3,7 @@ import useScrollReveal from '../hooks/useScrollReveal'
 const stats = [
   { number: '6M+', label: 'Customers served via BFSI platform' },
   { number: '80%', label: 'Query latency reduction (15s → 3s)' },
-  { number: '1.5+', label: 'Years of enterprise Java experience' },
+  { number: '2+', label: 'Years of enterprise Java experience' },
   { number: '8.47', label: 'CGPA — B.E. Computer Science' },
 ]
 
@@ -21,11 +21,9 @@ export default function About() {
             </div>
 
             <p className="about-bio reveal d1">
-              I'm a <strong>Java developer with nearly 2 years of experience</strong> in
-              designing and developing secure, scalable backend services and RESTful APIs using
-              Java and Spring Boot, with hands-on experience in frontend development
-              using React.js and a strong foundation in SQL, distributed systems, and
-              system integrations.
+              I'm a <strong>Software Developer with 2 years of experience</strong> building secure, scalable backend services for a UK banking client (6M+ 
+customers) using Java 17 and Spring Boot, and LLM-powered applications using Python, FastAPI, LangGraph and RAG. Strong 
+in SQL performance tuning, transactional consistency, and privacy-preserving AI systems.
             </p>
 
             <p className="about-bio reveal d2">

@@ -1,3 +1,4 @@
+
 import useScrollReveal from '../hooks/useScrollReveal'
 
 const categories = [
@@ -7,7 +8,32 @@ const categories = [
   },
   {
     label: 'Backend',
-    skills: ['Spring Boot', 'Microservices', 'RESTful APIs', 'Hibernate', 'JPA', 'Spring MVC'],
+    skills: [
+      'Spring Boot',
+      'Microservices',
+      'RESTful APIs',
+      'FastAPI',
+      'Flask',
+      'Hibernate',
+      'JPA',
+      'Spring MVC',
+    ],
+  },
+  {
+    label: 'AI / Generative AI',
+    skills: [
+      'LangChain',
+      'LangGraph',
+      'RAG',
+      'LLMs',
+      'Prompt Engineering',
+      'AI Agents',
+      'Agentic AI',
+      'Gemini Pro',
+      'Semantic Search',
+      'Vector Embeddings',
+      'NLP',
+    ],
   },
   {
     label: 'Frontend',
@@ -15,23 +41,36 @@ const categories = [
   },
   {
     label: 'DevOps / Cloud',
-    skills: ['Docker', 'Kubernetes', 'Jenkins', 'AWS'],
+    skills: ['Docker', 'Kubernetes', 'Jenkins', 'AWS', 'CI/CD'],
   },
   {
     label: 'Database',
-    skills: ['MySQL', 'PostgreSQL', 'MongoDB'],
+    skills: [
+      'MySQL',
+      'PostgreSQL',
+      'Oracle',
+      'MongoDB',
+      'SQL Optimization',
+    ],
   },
   {
     label: 'Security',
-    skills: ['JWT', 'RBAC', 'BCrypt'],
+    skills: ['JWT', 'RBAC', 'BCrypt', 'Spring Security'],
   },
   {
     label: 'Tools',
-    skills: ['Git', 'Maven', 'Postman', 'Docker'],
+    skills: ['Git', 'GitHub', 'Maven', 'Postman', 'VS Code'],
   },
   {
     label: 'CS Fundamentals',
-    skills: ['Data Structures & Algorithms', 'OOP', 'Operating Systems', 'System Design', 'Design Patterns', 'SOLID Principles'],
+    skills: [
+      'Data Structures & Algorithms',
+      'OOP',
+      'Operating Systems',
+      'System Design',
+      'Design Patterns',
+      'SOLID Principles',
+    ],
   },
 ]
 
@@ -45,17 +84,23 @@ export default function Skills() {
           <span className="eyebrow">// skills</span>
           <h2 className="section-title">Technical Arsenal</h2>
           <p className="section-sub">
-            Technologies and tools I use to build scalable, performant applications.
+            Technologies and tools I use to build scalable
+            applications and AI-powered solutions.
           </p>
         </div>
 
         <div className="skills-grid">
           {categories.map((cat, i) => (
-            <div key={cat.label} className={`card skill-cat reveal d${(i % 3) + 1}`}>
+            <div
+              key={cat.label}
+              className={`card skill-cat reveal d${(i % 3) + 1}`}
+            >
               <span className="skill-cat-label">{cat.label}</span>
               <div className="skill-tags">
                 {cat.skills.map((s) => (
-                  <span key={s} className="skill-pill">{s}</span>
+                  <span key={s} className="skill-pill">
+                    {s}
+                  </span>
                 ))}
               </div>
             </div>

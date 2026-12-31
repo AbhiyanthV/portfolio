@@ -1,13 +1,15 @@
 import { useEffect, useRef } from 'react'
 
 const floatingBadges = [
-  { label: 'Java',        top: '8%',   left: '-10%',  delay: '0s'    },
+  { label: 'Java',        top: '8%',   left: '-1%',  delay: '0s'    },
   { label: 'Spring Boot', top: '22%',  left: '96%',   delay: '0.6s'  },
   { label: 'React.js',    top: '62%',  left: '100%',  delay: '1.2s'  },
   { label: 'Docker',      top: '78%',  left: '-8%',   delay: '0.9s'  },
-  { label: 'AWS',         top: '48%',  left: '-12%',  delay: '1.8s'  },
+  { label: 'AWS',         top: '30%',  left: '-13%',  delay: '1.8s'  },
   { label: 'PostgreSQL',  top: '90%',  left: '60%',   delay: '0.3s'  },
   { label: 'Kubernetes',  top: '5%',   left: '55%',   delay: '1.5s'  },
+  { label: 'Pyhton',  top: '45%',   left: '85%',   delay: '1s'  },
+  { label: 'GenAi',  top: '47%',   left: '3%',   delay: '1s'  },
 ]
 
 const codeLines = [
@@ -16,8 +18,8 @@ const codeLines = [
   { indent: 1, text: 'role:',   val: '"Software Engineer"', color: 'var(--indigo)' },
   { indent: 1, text: 'company:', val: '"TCS"',             color: 'var(--violet)' },
   { indent: 1, text: 'domain:', val: '"BFSI"',             color: 'var(--cyan)'   },
-  { indent: 1, text: 'exp:',    val: '"1.5+ years"',        color: 'var(--emerald)'   },
-  { indent: 1, text: 'stack:',  val: '["Java", "Spring", "React"]', color: 'var(--amber)' },
+  { indent: 1, text: 'exp:',    val: '"2 years"',        color: 'var(--emerald)'   },
+  { indent: 1, text: 'stack:',  val: '["Java", "SpringBoot", "React","Python","LLM","GenAI"]', color: 'var(--amber)' },
   { indent: 0, text: '}',                                  color: 'var(--text-2)' },
 ]
 
@@ -45,7 +47,7 @@ export default function Hero() {
 
           {/* ── Left: text ── */}
           <div className="hero-content">
-            <div className="hero-label">Java Full Stack Developer</div>
+            <div className="hero-label">Software Developer</div>
 
             <h1 className="hero-name">Abhiyanth V</h1>
 
@@ -119,7 +121,7 @@ export default function Hero() {
                 key={b.label}
                 className="float-badge"
                 style={{ top: b.top, left: b.left, animationDelay: b.delay }}
-              >
+              > 
                 {b.label}
               </div>
             ))}
